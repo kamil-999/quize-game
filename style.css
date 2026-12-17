@@ -1,0 +1,153 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background-color: #f5efe6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+.container {
+  max-width: 600px;
+  width: 100%;
+  background-color: #c2330f;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+}
+.screen {
+  display: none;
+  padding: 2rem;
+  text-align: center;
+}
+.screen.active {
+  display: block;
+}
+/*start screen styles*/
+.start-screen h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #e86a33;
+}
+.start-screen p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #666;
+}
+.quiz-header {
+  margin-bottom: 2rem;
+}
+#question-text {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+  line-height: 1.4;
+}
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 25px;
+}
+.answer-btn {
+  background-color: #e86a33;
+  color: #333;
+  padding: 1rem;
+  font-size: 1rem;
+  border: 2px solid #eadbc8;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+.answer-btn:hover {
+  background-color: #eadbcc;
+  border-color: #eac0ac;
+}
+.answer-btn.correct {
+  background-color: #e6fff0;
+  color: #a3f0c4;
+  border-color: #28a745;
+}
+.answer-btn.incorrect {
+  background-color: #fff0f0;
+  color: #ffbdbd;
+  border-color: #dc3545;
+}
+.progress-bar {
+  height: 10px;
+  background-color: #f8f0e5;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.progress {
+  height: 100%;
+  background-color: #e86a33;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+/* RESUzLT SCREEN  */
+.result-screen h1 {
+  color: #e86a33;
+  margin-bottom: 30px;
+}
+.result-info {
+  margin-bottom: 30px;
+  background-color: #f8f0e5;
+  padding: 20px;
+  border-radius: 10px;
+}
+.result-message {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e86a33;
+}
+button {
+  background-color: #dd5014;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background-color: #d65a1f;
+}
+/* Responsive Design */
+@media (max-width: 500px) {
+  /* when we hit 500px and bellow implement the style below */
+  .screen {
+    padding: 1rem;
+  }
+  #start-screen h1 {
+    font-size: 2rem;
+  }
+  #question-text {
+    font-size: 1.3rem;
+  }
+  .answer-btn {
+    padding: 12px;
+  }
+  button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
